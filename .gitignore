@@ -1,0 +1,109 @@
+# =========================
+# OS / Editor
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VSCode
+.vscode/
+
+# =========================
+# Python / FastAPI
+# =========================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.penv/
+.venv/
+/.venv/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Coverage
+.pytest_cache/
+
+# PyInstaller
+#  Usually these files are written by a python script from a template
+#  before PyInstaller builds the exe, so as to inject date/other infos into it.
+*.manifest
+*.spec
+
+# Unit test / coverage
+coverage.xml
+nosetests.xml
+
+# Pyre type checker
+.pyre/
+
+# dotenv
+.env
+.env.*
+
+# Database files
+*.sqlite3
+*.db
+
+# Uvicorn/gunicorn logs
+*.log
+gunicorn.log
+uvicorn.log
+
+# Alembic (optional: include if you don't commit migrations)
+# alembic/versions/
+
+# =========================
+# JavaScript Frontend
+# =========================
+# Dependency directories
+node_modules/
+
+# Build directories
+dist/
+build/
+public/build/
+.parcel-cache/
+.next/
+.nuxt/
+.vite/
+.cache/
+
+# Vite / Vue specific
+node_modules/.vite/
+.vitepress/
+.vuepress/
+.vuepress/dist/
+.eslintcache
+.localhistory/
+
+# Environment files
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+
+# =========================
+# IDE / OS extras
+# =========================
+*.swp
+*.swo
+*.DS_Store
+ehthumbs.db
+Icon?
