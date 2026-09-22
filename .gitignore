@@ -5,9 +5,6 @@
 Thumbs.db
 desktop.ini
 
-# VSCode
-.vscode/
-
 # =========================
 # Python / FastAPI
 # =========================
@@ -85,7 +82,6 @@ public/build/
 .cache/
 
 # Vite / Vue specific
-node_modules/.vite/
 .vitepress/
 .vuepress/
 .vuepress/dist/
@@ -107,3 +103,37 @@ node_modules/.vite/
 *.DS_Store
 ehthumbs.db
 Icon?
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+*.tsbuildinfo
+
+.eslintcache
+
+# Cypress
+/cypress/videos/
+/cypress/screenshots/
+
+# Vitest
+__screenshots__/
+
+# Vite
+*.timestamp-*-*.mjs
