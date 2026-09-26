@@ -15,7 +15,7 @@ class Settings(BaseSettings):
     # class Config:
     #     env_file = ".env"
 
-    model_config = SettingsConfigDict(env_file="server/.env",env_file_encoding="utf-8", extra="ignore")
+    model_config = SettingsConfigDict(env_file="authServer/.env",env_file_encoding="utf-8", extra="ignore")
 
 
 @lru_cache
